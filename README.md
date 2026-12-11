@@ -26,7 +26,7 @@ Explore my technical portfolio, including hands-on projects, practical exercises
 
 ## Education
 - Cloud Infrastructure Specialist – EC Utbildning, Sweden
-- Expected graduation: December 2026
+- Expected graduation: July 2027
 
 ## Career Interests
 Cloud Engineering | IT Infrastructure | DevOps | System Administration | Cloud Security
